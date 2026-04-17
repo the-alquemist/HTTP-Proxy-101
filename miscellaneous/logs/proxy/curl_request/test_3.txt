@@ -1,0 +1,102 @@
+### buffsize == 100 ###
+
+... Creando socket - Proxy
+... Esperando clientes
+... Conexión aceptada desde ('192.168.124.1', 41896)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 100
+
+... HTTP sizes -> start line: 39 bytes, headers: 92 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/ HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: curl/8.15.0
+Accept: */*
+Proxy-Connection: Keep-Alive
+
+
+
+... Enviando solicitud al servidor destino cc4303.bachmann.cl:80
+
+... Reenviando respuesta filtrada al cliente:
+HTTP/1.1 200 OK
+Server: nginx/1.17.0
+Date: Mon, 13 Apr 2026 20:51:52 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 223
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>
+
+... Conexión con servidor destino cc4303.bachmann.cl:80 cerrada.
+
+... Conexión con ('192.168.124.1', 41896) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+
+### buffsize == 50 ###
+
+... Creando socket - Proxy
+... Esperando clientes
+... Conexión aceptada desde ('192.168.124.1', 60428)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 50
+
+... HTTP sizes -> start line: 39 bytes, headers: 92 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/ HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: curl/8.15.0
+Accept: */*
+Proxy-Connection: Keep-Alive
+
+
+
+... Enviando solicitud al servidor destino cc4303.bachmann.cl:80
+
+... Reenviando respuesta filtrada al cliente:
+HTTP/1.1 200 OK
+Server: nginx/1.17.0
+Date: Mon, 13 Apr 2026 20:55:13 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 223
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>
+
+... Conexión con servidor destino cc4303.bachmann.cl:80 cerrada.
+
+... Conexión con ('192.168.124.1', 60428) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+

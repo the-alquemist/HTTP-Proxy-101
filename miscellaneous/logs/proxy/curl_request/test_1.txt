@@ -1,0 +1,44 @@
+... Creando socket - Proxy
+... Esperando clientes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/ HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: curl/8.15.0
+Accept: */*
+Proxy-Connection: Keep-Alive
+
+
+
+... Enviando solicitud al servidor destino cc4303.bachmann.cl:80
+
+... Reenviando respuesta filtrada al cliente:
+HTTP/1.1 200 OK
+Server: nginx/1.17.0
+Date: Mon, 13 Apr 2026 19:25:39 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 223
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>
+
+... Conexión con servidor destino cc4303.bachmann.cl:80 cerrada.
+
+... Conexión con ('192.168.124.1', 59222) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+

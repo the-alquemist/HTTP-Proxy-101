@@ -1,0 +1,108 @@
+... Creando socket - Proxy
+... Esperando clientes
+... Conexión aceptada desde ('192.168.124.1', 57746)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 50
+
+... HTTP sizes -> start line: 39 bytes, headers: 330 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/ HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.9
+Accept-Encoding: gzip, deflate
+Sec-GPC: 1
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+
+
+... Enviando solicitud al servidor destino cc4303.bachmann.cl:80
+
+... Reenviando respuesta filtrada al cliente:
+HTTP/1.1 200 OK
+Server: nginx/1.17.0
+Date: Mon, 13 Apr 2026 21:25:04 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 223
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>
+
+... Conexión con servidor destino cc4303.bachmann.cl:80 cerrada.
+
+... Conexión con ('192.168.124.1', 57746) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+
+... Creando socket - Proxy
+... Esperando clientes
+... Conexión aceptada desde ('192.168.124.1', 34764)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 50
+
+... HTTP sizes -> start line: 46 bytes, headers: 330 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/replace HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.9
+Accept-Encoding: gzip, deflate
+Sec-GPC: 1
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+
+
+... Enviando solicitud al servidor destino cc4303.bachmann.cl:80
+
+... Reenviando respuesta filtrada al cliente:
+HTTP/1.1 200 OK
+Server: nginx/1.17.0
+Date: Mon, 13 Apr 2026 21:26:40 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 1225
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Qué es un [REDACTED]?</title>
+</head>
+<body>
+    <h2>¿Qué es un [REDACTED]?</h2>
+    <p>Un [REDACTED] es cualquier dispositivo intermedio entre un cliente y servidor, comúnmente utilizado para realizar las consultas a nombre del cliente y luego reenviárselas. Un [REDACTED] necesita ser capaz de recibir consultas como lo haría un servidor y luego (re)enviarlas como lo haría un cliente. Un ejemplo de uso de [REDACTED] es acceder desde sus casas a artículos científicos usando el [REDACTED] del [FORBIDDEN]. Artículos a los que ustedes no acceso, pero la Universidad sí. Esto funciona pues al utilizar el [REDACTED] del [FORBIDDEN] para solicitar un artículo a una [???] a la cual la Universidad tiene acceso, el [REDACTED] del [FORBIDDEN] reenvía su petición desde la red del [FORBIDDEN] la cual es parte de la red de la Universidad. Luego desde la [???] ven que la Universidad está solicitando un artículo y como esta tiene acceso a la [???], le entregan el artículo sin problemas. Finalmente el artículo es recibido por el [REDACTED] del [FORBIDDEN] y quien reenvía el artículo a ustedes en sus casas.</p>
+</body>
+</html>
+
+... Conexión con servidor destino cc4303.bachmann.cl:80 cerrada.
+
+... Conexión con ('192.168.124.1', 34764) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+

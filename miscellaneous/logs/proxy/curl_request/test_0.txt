@@ -1,0 +1,21 @@
+... Creando socket - Proxy
+... Esperando clientes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/secret HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: curl/8.15.0
+Accept: */*
+Proxy-Connection: Keep-Alive
+
+
+
+... Solicitud bloqueada por política de proxy. Enviando respuesta de bloqueo al cliente.
+
+... Conexión con ('192.168.124.1', 48768) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+

@@ -1,0 +1,31 @@
+### Test A ###
+
+command: curl cc4303.bachmann.cl -x 192.168.124.69:8096
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>
+
+### Test B ###
+
+command: curl cc4303.bachmann.cl/replace -x 192.168.124.69:8096
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Qué es un [REDACTED]?</title>
+</head>
+<body>
+    <h2>¿Qué es un [REDACTED]?</h2>
+    <p>Un [REDACTED] es cualquier dispositivo intermedio entre un cliente y servidor, comúnmente utilizado para realizar las consultas a nombre del cliente y luego reenviárselas. Un [REDACTED] necesita ser capaz de recibir consultas como lo haría un servidor y luego (re)enviarlas como lo haría un cliente. Un ejemplo de uso de [REDACTED] es acceder desde sus casas a artículos científicos usando el [REDACTED] del [FORBIDDEN]. Artículos a los que ustedes no acceso, pero la Universidad sí. Esto funciona pues al utilizar el [REDACTED] del [FORBIDDEN] para solicitar un artículo a una [???] a la cual la Universidad tiene acceso, el [REDACTED] del [FORBIDDEN] reenvía su petición desde la red del [FORBIDDEN] la cual es parte de la red de la Universidad. Luego desde la [???] ven que la Universidad está solicitando un artículo y como esta tiene acceso a la [???], le entregan el artículo sin problemas. Finalmente el artículo es recibido por el [REDACTED] del [FORBIDDEN] y quien reenvía el artículo a ustedes en sus casas.</p>
+</body>
+</html>

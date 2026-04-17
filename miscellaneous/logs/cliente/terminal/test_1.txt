@@ -1,0 +1,13 @@
+command: curl cc4303.bachmann.cl -x 192.168.124.69:8096
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CC4303</title>
+</head>
+<body>
+    <h1>Bienvenide Joaquin Acosta!</h1>
+    <h3><a href="replace">¿Qué es un [REDACTED]?</a></h3>
+</body>
+</html>

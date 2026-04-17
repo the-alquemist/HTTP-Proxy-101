@@ -1,0 +1,14 @@
+command: curl cc4303.bachmann.cl/secret -x 192.168.124.69:8096
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Blocked</title>
+    </head>
+    <body style="font-family: sans-serif; margin: 2rem;">
+        <h1>Access blocked</h1>
+        <p>This request was blocked by the proxy policy.</p>
+        <img src="/home/test/redes/miscellaneous/images/sphynx.jpg" alt="Blocked" style="max-width: 420px; width: 100%; height: auto;">
+    </body>
+</html>

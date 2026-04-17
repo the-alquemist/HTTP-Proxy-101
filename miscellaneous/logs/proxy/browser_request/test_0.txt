@@ -1,0 +1,56 @@
+... Creando socket - Proxy
+... Esperando clientes
+... Conexión aceptada desde ('192.168.124.1', 38648)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 50
+
+... HTTP sizes -> start line: 45 bytes, headers: 330 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/secret HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.9
+Accept-Encoding: gzip, deflate
+Sec-GPC: 1
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+
+
+... Solicitud bloqueada por política de proxy. Enviando respuesta de bloqueo al cliente.
+
+... Conexión con ('192.168.124.1', 38648) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Conexión aceptada desde ('192.168.124.1', 38664)
+
+... Recibiendo solicitud HTTP del cliente con buffsize 50
+
+... HTTP sizes -> start line: 86 bytes, headers: 349 bytes, body: 0 bytes
+Se ha recibido el siguiente mensaje:
+GET http://cc4303.bachmann.cl/home/test/redes/miscellaneous/images/sphynx.jpg HTTP/1.1
+Host: cc4303.bachmann.cl
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.9
+Accept-Encoding: gzip, deflate
+Sec-GPC: 1
+Connection: keep-alive
+Referer: http://cc4303.bachmann.cl/secret
+Priority: u=5, i
+
+
+
+... Solicitud de imagen bloqueada detectada. Enviando imagen local desde proxy.
+
+... Conexión con ('192.168.124.1', 38664) ha sido cerrada
+
+... Solicitud procesada. Esperando nuevas conexiones.
+
+... Interrupción recibida (Ctrl+C).
+
+... Socket del proxy cerrado correctamente.
+
