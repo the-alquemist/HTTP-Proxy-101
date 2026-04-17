@@ -8,7 +8,7 @@ TCP-based HTTP server with two modes:
 
 ## Overview
 
-`tcp_socket_server_v3.py`:
+`tcp_socket_server_v4.py`:
 
 - Handles full HTTP requests (including body)
 - Can forward requests to external servers (proxy mode)
@@ -55,13 +55,13 @@ TCP-based HTTP server with two modes:
 ### Simple Mode
 
 ```bash
-python3 tcp_socket_server_v3.py --ip 127.0.0.1 --port 80
+python3 tcp_socket_server_v4.py --ip 127.0.0.1 --port 80
 ```
 
 ### Proxy Mode
 
 ```bash
-python3 tcp_socket_server_v3.py <config.json> --proxy --ip 127.0.0.1 --port 80
+python3 tcp_socket_server_v4.py <config.json> --proxy --ip 127.0.0.1 --port 80
 ```
 
 ---
